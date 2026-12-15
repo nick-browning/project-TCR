@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# VS Code workspace files
+*.code-workspace
+
+# Data files
+cellrangermulti_config.csv
+cellranger_multi_feature_ref.csv
+totalseq-C_antibodies.csv
