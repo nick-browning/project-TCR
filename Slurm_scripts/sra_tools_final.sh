@@ -24,7 +24,7 @@ module load SRA-Toolkit/3.0.5
 
 # Hardcoded directories and files, will need to change to nextflow parameters in future
 OUTDIR=/data/scratch/projects/punim1612/nick/sra_tools_sample_run_2_BCR
-ASSAY_LIST=/data/projects/punim1612/CSI/Nick-project/Slurm_scripts/sample_assays.tsv
+ASSAY_LIST=/data/projects/punim1612/CSI/Nick-project/sample_assays.tsv
 DETECT_R1=/data/projects/punim1612/CSI/Nick-project/Slurm_scripts/detect_r1.py
 WL_DIR=/apps/easybuild-2022/easybuild/software/Core/CellRanger/9.0.1/lib/python/cellranger/barcodes
 
